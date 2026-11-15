@@ -1,13 +1,15 @@
 /*
 ==========================================
 Retail Sales Analysis
-File : 02_Customer_Analysis
+File : 02_Customer_Analysis.sql
 
 Author : Priya Kumari
 Database : classicmodels
 
 Description:
-Executive Sales KPIs
+Customer Analysis
+Customer Purchasing Behaviour and Revenue Contribution
+Customer Segmentation, Order Patterns and Retention
 ==========================================
 */
 -- 1: Who are the top 10 customers by sales?

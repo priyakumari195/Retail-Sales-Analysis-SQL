@@ -1,13 +1,15 @@
 /*
 ==========================================
 Retail Sales Analysis
-File : 05_Office_Analysis
+File : 05_Office_Analysis.sql
 
 Author : Priya Kumari
 Database : classicmodels
 
 Description:
-Executive Sales KPIs
+Office Performance Analysis
+Sales Performance Across Different Office Locations
+Revenue Contribution, Employee Productivity and Office Rankings
 ==========================================
 */
 

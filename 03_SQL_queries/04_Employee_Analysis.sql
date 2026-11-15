@@ -1,13 +1,15 @@
 /*
 ==========================================
 Retail Sales Analysis
-File : 04_Employee_Analysis
+File : 04_Employee_Analysis.sql
 
 Author : Priya Kumari
 Database : classicmodels
 
 Description:
-Executive Sales KPIs
+Employee Sales Performance Analysis
+Sales Representative Productivity and Performance
+Revenue Contribution, Customer Management and Rankings
 ==========================================
 */
 
@@ -365,6 +367,7 @@ WITH sales_details AS
         E.employeeNumber,
         C.customerNumber
 ),
+
 customer_rank AS
 (
     SELECT

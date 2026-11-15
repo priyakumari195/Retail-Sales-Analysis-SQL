@@ -1,14 +1,15 @@
 /*
 ==========================================
 Retail Sales Analysis
-File : 03_Product
-_Analysis
-
+File : 03_Product_Analysis.sql
+.
 Author : Priya Kumari
 Database : classicmodels
 
 Description:
-Executive Sales KPIs
+Product Analysis
+Product and Product Line Sales Performance
+Revenue Contribution, Quantity Sold and Product Rankings
 ==========================================
 */
 
