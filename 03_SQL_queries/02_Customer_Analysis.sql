@@ -203,3 +203,28 @@ SELECT
     total_orders,
     total_sales / total_orders AS average_order_value
 FROM requirement;
+
+-- 10. identify customers who placed only one order versus repeat customers?
+
+WITH customer_orders AS (
+SELECT
+	customerNumber,
+	COUNT(orderNumber) AS total_orders
+FROM orders 
+GROUP BY customerNumber
+),
+customer_type AS (
+SELECT
+	customerNumber,
+	total_orders,
+CASE
+	WHEN total_orders = 1 THEN 'One-time Customer'
+		ELSE 'Repeat Customer'
+END AS purchase_type
+FROM customer_orders
+)
+SELECT
+    purchase_type,
+    COUNT(customerNumber) AS total_customers
+FROM customer_type
+GROUP BY purchase_type;

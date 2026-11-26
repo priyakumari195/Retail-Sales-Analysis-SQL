@@ -323,7 +323,7 @@ FROM sales_details
 SELECT *
 FROM customer_rank
 WHERE C_rank <= 3
-ORDER BY officeCode, sales_year
+ORDER BY officeCode
 ;
 
 

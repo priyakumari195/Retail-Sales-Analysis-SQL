@@ -243,6 +243,7 @@ ORDER  BY employeeNumber,
           sales_year ;
 
 
+
 -- Q10. Top Customers Managed by Each Employee
 -- For each employee, identify their top 3 customers based on total sales.
 -- Skills: multi-level aggregation, RANK()/ROW_NUMBER(), PARTITION BY
