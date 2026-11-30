@@ -125,7 +125,6 @@ Explored yearly and monthly sales trends, customer revenue contribution, product
 
 ## Project Structure
 
-```text
 Retail-Sales-Analysis-SQL/
 │
 ├── README.md
@@ -135,11 +134,12 @@ Retail-Sales-Analysis-SQL/
 ├── 04_insights/
 ├── 05_recommendations/
 └── 06_Screenshots/
-```
 
----
+
+-------
 
 ## Project Status
+
 
 - SQL Analysis: Completed
 - Business Insights: Completed
